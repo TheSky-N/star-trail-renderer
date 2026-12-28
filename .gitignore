@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 本机配置与缓存
+星空延时渲染器/settings.json
+星空延时渲染器/caps.json
+星空延时渲染器/启动错误.log
+
+# 测试与临时产物
+星空延时渲染器/tests/_out/
+星空延时渲染器/tests/_engine_out/
+星空延时渲染器/.probe_tmp_*/
+星空延时渲染器/acl_*/
+*.ffmpeg.log
+.lrt/
+
+# 早期调试目录只保留主脚本，忽略预览视频/日志/调试图
+_xkhs_work/*
+!_xkhs_work/render_starrails.py
+
+# 原始素材、成片与根目录渲染输出（体积大，不进 Git）
+/*.jpg
+/*.jpeg
+/*.png
+/*.mp4
+/*.mov
+/*.mkv
+/*.tif
+/*.tiff
+
+星空延时渲染器/tests/_out_cli.jpg
